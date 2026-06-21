@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coco 小红书写作"
+  short_description: "为 Coco 写小红书标题、正文和轻量配图发布包"
+  default_prompt: "Use $coco-xiaohongshu-writer to turn my rough idea into a Xiaohongshu post with publish-ready title, optional subtitle, copyable body, and lightweight image placement guidance."
